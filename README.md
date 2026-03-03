@@ -53,7 +53,8 @@ It helped me understand how to build a complete mini-application from scratch â€
 1. Clone the repository: 
 git clone https://github.com/lightning950/Expense-Tracker-CLI.git
 2. Navigate into the folder
-3. Install dependencies: pip install -r requirements.txt
+3. Install dependencies:
+   pip install -r requirements.txt
    (make sure to install and run it the same python environment)
 4. Run the application
    python expense_tracker.py
